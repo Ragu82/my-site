@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Logo Showcase — Ragu Lakshmanan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: #1A1A1A;
+      color: #ccc;
+      min-height: 100vh;
+      padding: 60px 40px;
+    }
+    h1 {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #555;
+      margin-bottom: 48px;
+    }
+
+    .showcase {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+
+    .panel {
+      padding: 80px 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 48px;
+    }
+
+    .panel-label {
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.4;
+    }
+
+    /* Dark panel */
+    .panel-dark { background: #0F0F0F; }
+
+    /* Light panel */
+    .panel-light { background: #F7F4F0; }
+
+    /* Logo on light: invert text colours */
+    .panel-light .logo-name { fill: #0F0F0F; }
+    .panel-light .logo-sub  { fill: #6A6560; }
+    .panel-light .logo-sep  { stroke: #C8C3BE; }
+
+    /* Full-width mark-only row */
+    .mark-row {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+    .mark-panel {
+      padding: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mark-panel-dark  { background: #0F0F0F; }
+    .mark-panel-light { background: #F7F4F0; }
+
+    img { display: block; max-width: 100%; }
+
+    /* Inline SVG sizing */
+    svg.logo     { width: 100%; max-width: 372px; height: auto; }
+    svg.logo-mark { width: 80px; height: 80px; }
+  </style>
+</head>
+<body>
+
+  <h1>Logo Showcase — Ragu Lakshmanan</h1>
+
+  <!-- Full lockup on dark / light -->
+  <div class="showcase">
+
+    <!-- Dark background -->
+    <div class="panel panel-dark">
+      <span class="panel-label">Dark background</span>
+      <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 72" aria-label="Ragu Lakshmanan">
+        <defs>
+          <style>
+            @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=DM+Sans:opsz,wght@9..40,500&amp;display=swap');
+          </style>
+        </defs>
+        <circle cx="36" cy="36" r="33.5" fill="none" stroke="#C9923A" stroke-width="1"/>
+        <circle cx="36" cy="36" r="28.5" fill="none" stroke="#C9923A" stroke-width="0.35" opacity="0.35"/>
+        <text x="36" y="45" font-family="'Cormorant Garamond', Georgia, serif" font-size="23" font-weight="600" text-anchor="middle" fill="#C9923A" letter-spacing="2.5">RL</text>
+        <line x1="84" y1="17" x2="84" y2="55" stroke="#363230" stroke-width="1"/>
+        <text x="100" y="33" font-family="'Cormorant Garamond', Georgia, serif" font-size="19.5" font-weight="600" letter-spacing="2.5" fill="#F2EDE6">RAGU LAKSHMANAN</text>
+        <text x="101" y="52" font-family="'DM Sans', Helvetica, sans-serif" font-size="7.5" font-weight="500" letter-spacing="5.5" fill="#7A7571">SENIOR HR PARTNER</text>
+      </svg>
+    </div>
+
+    <!-- Light background -->
+    <div class="panel panel-light">
+      <span class="panel-label" style="color:#aaa;">Light background</span>
+      <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 72" aria-label="Ragu Lakshmanan">
+        <circle cx="36" cy="36" r="33.5" fill="none" stroke="#C9923A" stroke-width="1"/>
+        <circle cx="36" cy="36" r="28.5" fill="none" stroke="#C9923A" stroke-width="0.35" opacity="0.35"/>
+        <text x="36" y="45" font-family="'Cormorant Garamond', Georgia, serif" font-size="23" font-weight="600" text-anchor="middle" fill="#C9923A" letter-spacing="2.5">RL</text>
+        <line x1="84" y1="17" x2="84" y2="55" stroke="#C8C3BE" stroke-width="1"/>
+        <text x="100" y="33" font-family="'Cormorant Garamond', Georgia, serif" font-size="19.5" font-weight="600" letter-spacing="2.5" fill="#0F0F0F">RAGU LAKSHMANAN</text>
+        <text x="101" y="52" font-family="'DM Sans', Helvetica, sans-serif" font-size="7.5" font-weight="500" letter-spacing="5.5" fill="#6A6560">SENIOR HR PARTNER</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Mark only (icon/avatar use) -->
+  <div class="mark-row">
+    <div class="mark-panel mark-panel-dark">
+      <svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" aria-label="RL monogram">
+        <circle cx="36" cy="36" r="33.5" fill="none" stroke="#C9923A" stroke-width="1.2"/>
+        <circle cx="36" cy="36" r="28" fill="none" stroke="#C9923A" stroke-width="0.4" opacity="0.35"/>
+        <text x="36" y="46" font-family="'Cormorant Garamond', Georgia, serif" font-size="26" font-weight="600" text-anchor="middle" fill="#C9923A" letter-spacing="3">RL</text>
+      </svg>
+    </div>
+    <div class="mark-panel mark-panel-light">
+      <svg class="logo-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" aria-label="RL monogram">
+        <circle cx="36" cy="36" r="33.5" fill="none" stroke="#C9923A" stroke-width="1.2"/>
+        <circle cx="36" cy="36" r="28" fill="none" stroke="#C9923A" stroke-width="0.4" opacity="0.35"/>
+        <text x="36" y="46" font-family="'Cormorant Garamond', Georgia, serif" font-size="26" font-weight="600" text-anchor="middle" fill="#C9923A" letter-spacing="3">RL</text>
+      </svg>
+    </div>
+  </div>
+
+</body>
+</html>

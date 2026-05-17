@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 72" role="img" aria-label="Ragu Lakshmanan, Senior HR Partner">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&amp;family=DM+Sans:opsz,wght@9..40,500&amp;display=swap');
+      .logo-name { fill: #F2EDE6; }
+      .logo-sub  { fill: #7A7571; }
+      .logo-sep  { stroke: #363230; }
+    </style>
+  </defs>
+
+  <!-- Outer ring -->
+  <circle cx="36" cy="36" r="33.5"
+          fill="none" stroke="#C9923A" stroke-width="1"/>
+  <!-- Inner accent ring -->
+  <circle cx="36" cy="36" r="28.5"
+          fill="none" stroke="#C9923A" stroke-width="0.35" opacity="0.35"/>
+
+  <!-- RL monogram -->
+  <text x="36" y="45"
+        font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+        font-size="23" font-weight="600"
+        text-anchor="middle"
+        fill="#C9923A"
+        letter-spacing="2.5">RL</text>
+
+  <!-- Thin vertical separator -->
+  <line x1="84" y1="17" x2="84" y2="55" stroke-width="1" class="logo-sep"/>
+
+  <!-- Full name -->
+  <text x="100" y="33"
+        font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif"
+        font-size="19.5" font-weight="600"
+        letter-spacing="2.5"
+        class="logo-name">RAGU LAKSHMANAN</text>
+
+  <!-- Role tagline -->
+  <text x="101" y="52"
+        font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif"
+        font-size="7.5" font-weight="500"
+        letter-spacing="5.5"
+        class="logo-sub">SENIOR HR PARTNER</text>
+</svg>
